@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Escola — Missão Conhecimento</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+</head>
+<body>
+  <main id="game-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">✦</span><div><strong>A ESCOLA</strong><small>MISSÃO CONHECIMENTO</small></div></div>
+      <div class="top-actions">
+        <button id="quests-button">Missões <kbd>J</kbd></button>
+        <button id="bag-button">Mochila <kbd>I</kbd></button>
+        <button id="save-button">Salvar</button>
+      </div>
+    </header>
+    <section id="game-frame">
+      <div id="game"></div>
+      <div id="hud">
+        <div class="hud-card"><span class="eyebrow">CAPÍTULO 01</span><strong>O primeiro dia</strong><small id="room-name">Entrada principal</small></div>
+        <div class="objective"><span>OBJETIVO ATUAL</span><strong id="objective-text">Converse com a Diretora Geraldina.</strong></div>
+        <div class="hint">WASD / SETAS · E INTERAGIR · I MOCHILA · J MISSÕES</div>
+      </div>
+      <div id="overlay" class="overlay hidden" aria-live="polite"></div>
+      <div id="dialogue" class="dialogue hidden">
+        <div class="portrait" id="portrait">G</div>
+        <div class="dialogue-content"><div class="speaker" id="speaker">DIRETORA GERALDINA</div><p id="dialogue-text"></p><div class="dialogue-footer"><span id="dialogue-hint">ENTER para continuar</span><button id="dialogue-next">Continuar ↵</button></div></div>
+      </div>
+    </section>
+    <footer class="footer"><span>Uma aventura escolar em pixel art</span><span id="save-status">Progresso local</span></footer>
+  </main>
+  <script src="src/data/gameData.js"></script>
+  <script src="src/systems/SaveSystem.js"></script>
+  <script src="src/scenes/BootScene.js"></script>
+  <script src="src/scenes/SchoolScene.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
